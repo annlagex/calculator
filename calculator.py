@@ -7,6 +7,9 @@ if operation == "+":
 
    print(number_1 + number_2)
 
+elif operation == "-":
+      print(number_1 - number_2)
+
 else:
 
    print("Nieprawidłowa operacja")
